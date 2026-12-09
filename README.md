@@ -41,12 +41,32 @@ My focus is practical, public-facing software: clear information design, accessi
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Radix UI](https://img.shields.io/badge/Radix_UI-161616?style=for-the-badge&logo=radixui&logoColor=white)
 
-**Tools & data**
+**Backend, data & infrastructure**
+
+![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Turso](https://img.shields.io/badge/Turso-4DB3FF?style=for-the-badge&logo=turso&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F53F?style=for-the-badge&logo=drizzle&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![WorkOS](https://img.shields.io/badge/WorkOS-6366F1?style=for-the-badge&logo=workos&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+
+**Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+
+### Tech architecture
+
+For full-stack client platforms, my usual architecture is:
+
+- **API** â€” Hono, a lightweight TypeScript web framework, deployed on Cloudflare (Workers / Pages)
+- **Database** â€” Turso (distributed SQLite) accessed through Drizzle ORM, or Supabase (Postgres) depending on the project
+- **Auth** â€” WorkOS for authentication and enterprise SSO
+- **Validation** â€” Zod schemas shared end-to-end between client and API, so invalid data is caught early
+- **Observability** â€” Sentry for error and performance monitoring across the frontend and API
 
 ---
 
