@@ -89,4 +89,5 @@ For full-stack client platforms, my usual architecture is:
 ## Connect
 
 - GitHub: [@torralbaronnel-source](https://github.com/torralbaronnel-source)
+- Facebook: [ronnelqt](https://www.facebook.com/ronnelqt)
 - Location: Quezon City, Philippines
