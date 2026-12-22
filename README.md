@@ -1,16 +1,17 @@
 # Hi, I'm Ronnel Torralba
 
-A developer based in **Quezon City, Philippines**, building civic-tech tools that make local government more transparent and easier to use â€” from city services and directories to public budget data anyone can understand and check.
+A developer based in **Quezon City, Philippines**, building civic-tech tools that make local government more transparent and easier to use — from city services and directories to public budget data anyone can understand and check.
 
-Currently with **NextLevel Boost PH**, and actively building in the [BetterGov.ph](https://github.com/bettergovph) ecosystem.
+Currently with **NextLevel Boost PH**, and building in the [BetterGov.ph](https://github.com/bettergovph) ecosystem.
 
 ---
 
 ## What I'm building
 
-- **Better Quezon City** â€” a community transparency portal for Quezon City: city services and guides, government directory, budget, statistics, and news, using live data from the BetterGov.ph Budget API and official QC sources.
-- **Quezon City Budget Portal** â€” FY2027 budget transparency built on the BetterGov.ph Budget API: NEP vs. House Bill 10858 project comparison and enacted budgets from 2020â€“2026.
-- **Better LGU Directory** â€” a community-maintained directory of digital transparency portals across LGUs in the Philippines.
+- **UCC Spin & Win** — a mobile-first promo microsite for UCC Coffee Philippines: spin and scratch games, guaranteed rewards, server-side prize inventory, and a staff dashboard.
+- **Better Quezon City** — a community transparency portal for Quezon City: city services and guides, government directory, budget, statistics, and news, using live data from the BetterGov.ph Budget API and official QC sources.
+- **Quezon City Budget Portal** — FY2027 budget transparency built on the BetterGov.ph Budget API: NEP vs. House Bill 10858 project comparison and enacted budgets from 2020–2026.
+- **Better LGU Directory** — a community-maintained directory of digital transparency portals across LGUs in the Philippines.
 
 My focus is practical, public-facing software: clear information design, accessible data, and no-backend architectures that rely on public APIs where possible.
 
@@ -20,9 +21,12 @@ My focus is practical, public-facing software: clear information design, accessi
 
 | Project | Description | Live site |
 | --- | --- | --- |
-| [betterquezoncity](https://github.com/torralbaronnel-source/betterquezoncity) | Community transparency portal for Quezon City â€” services, directory, budget, statistics, and news | [better-quezon-city.lovable.app](https://better-quezon-city.lovable.app) |
-| [betterquezoncity-budget](https://github.com/torralbaronnel-source/betterquezoncity-budget) | Quezon City budget transparency portal â€” NEP vs. HB 10858 comparison, enacted budgets 2020â€“2026 | [quezon-city-budget.lovable.app](https://quezon-city-budget.lovable.app) |
+| UCC Spin & Win | Mobile-first promo microsite for UCC Coffee Philippines — spin and scratch games, guaranteed rewards, staff dashboard | [ucc-coffeerewardszone.club](https://ucc-coffeerewardszone.club/) |
+| [betterquezoncity](https://github.com/torralbaronnel-source/betterquezoncity) | Community transparency portal for Quezon City — services, directory, budget, statistics, and news | [better-quezon-city.lovable.app](https://better-quezon-city.lovable.app) |
+| [betterquezoncity-budget](https://github.com/torralbaronnel-source/betterquezoncity-budget) | Quezon City budget transparency portal — NEP vs. HB 10858 comparison, enacted budgets 2020–2026 | [budget.betterquezoncity.org](https://budget.betterquezoncity.org/) |
 | [better-lgu-directory](https://github.com/torralbaronnel-source/better-lgu-directory) | Community-maintained directory of Better LGU digital transparency portals across the Philippines | [lgu.bettergov.ph](http://lgu.bettergov.ph/) |
+
+My portfolio site lives at [ronnel-portfolio](https://github.com/torralbaronnel-source/ronnel-portfolio).
 
 ---
 
@@ -58,16 +62,6 @@ My focus is practical, public-facing software: clear information design, accessi
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 
-### Tech architecture
-
-For full-stack client platforms, my usual architecture is:
-
-- **API** â€” Hono, a lightweight TypeScript web framework, deployed on Cloudflare (Workers / Pages)
-- **Database** â€” Turso (distributed SQLite) accessed through Drizzle ORM, or Supabase (Postgres) depending on the project
-- **Auth** â€” WorkOS for authentication and enterprise SSO
-- **Validation** â€” Zod schemas shared end-to-end between client and API, so invalid data is caught early
-- **Observability** â€” Sentry for error and performance monitoring across the frontend and API
-
 ---
 
 ## GitHub stats
@@ -81,6 +75,7 @@ For full-stack client platforms, my usual architecture is:
 ## Currently
 
 - Building and maintaining the Better Quezon City and budget transparency portals
+- Shipping the UCC Spin & Win campaign for UCC Coffee Philippines
 - Working with public government data (BetterGov.ph Budget API) for open-data projects
 - Building web platforms for local businesses and communities through NextLevel Boost PH
 
@@ -90,4 +85,5 @@ For full-stack client platforms, my usual architecture is:
 
 - GitHub: [@torralbaronnel-source](https://github.com/torralbaronnel-source)
 - Facebook: [ronnelqt](https://www.facebook.com/ronnelqt)
+- Email: [torralbaronnel@gmail.com](mailto:torralbaronnel@gmail.com)
 - Location: Quezon City, Philippines
