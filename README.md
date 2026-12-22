@@ -26,7 +26,7 @@ My focus is practical, public-facing software: clear information design, accessi
 | [betterquezoncity-budget](https://github.com/torralbaronnel-source/betterquezoncity-budget) | Quezon City budget transparency portal — NEP vs. HB 10858 comparison, enacted budgets 2020–2026 | [budget.betterquezoncity.org](https://budget.betterquezoncity.org/) |
 | [better-lgu-directory](https://github.com/torralbaronnel-source/better-lgu-directory) | Community-maintained directory of Better LGU digital transparency portals across the Philippines | [lgu.bettergov.ph](http://lgu.bettergov.ph/) |
 
-My portfolio site lives at [ronnel-portfolio](https://github.com/torralbaronnel-source/ronnel-portfolio).
+My portfolio: [torralbaronnel-source.github.io/ronnel-portfolio](https://torralbaronnel-source.github.io/ronnel-portfolio/) · [source](https://github.com/torralbaronnel-source/ronnel-portfolio).
 
 ---
 
