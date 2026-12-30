@@ -4,7 +4,7 @@ A developer based in **Quezon City, Philippines**, building web platforms and ci
 
 Currently with **NextLevel Boost PH**, and building in the [BetterGov.ph](https://github.com/bettergovph) ecosystem.
 
-> **Featured app:** [NextLevelPanel.site](https://nextlevelpanel.site/) — a global SMM panel for social media growth with live rates, public-link ordering, refill guarantees and a reseller API.
+> **Featured app:** [NextLevelPanel.site](https://nextlevelpanel.site/) — a global SMM panel for social media growth with live rates, public-link ordering, refill guarantees and a reseller API. [Read the case study](https://torralbaronnel-source.github.io/ronnel-portfolio/nextlevelpanel.html).
 
 ---
 
@@ -15,6 +15,7 @@ Currently with **NextLevel Boost PH**, and building in the [BetterGov.ph](https:
 - **Better Quezon City** — a community transparency portal for Quezon City: city services and guides, government directory, budget, statistics, and news, using live data from the BetterGov.ph Budget API and official QC sources.
 - **Quezon City Budget Portal** — FY2027 budget transparency built on the BetterGov.ph Budget API: NEP vs. House Bill 10858 project comparison and enacted budgets from 2020–2026.
 - **Better LGU Directory** — a community-maintained directory of digital transparency portals across LGUs in the Philippines.
+- **HyperFrames Videos** — a local video studio that turns HTML layouts, AI-generated stills and reusable lettering blocks into product ads, vertical cuts and short anime scenes; it rendered the 60-second NextLevelPanel tour embedded on the live site.
 
 My focus is practical software people actually use: clear information design, reliable data, and serverless architecture that stays simple to run and maintain.
 
@@ -40,6 +41,7 @@ My portfolio: [torralbaronnel-source.github.io/ronnel-portfolio](https://torralb
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
 **Frontend**
 
@@ -65,6 +67,7 @@ My portfolio: [torralbaronnel-source.github.io/ronnel-portfolio](https://torralb
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![HyperFrames](https://img.shields.io/badge/HyperFrames-0B5A46?style=for-the-badge)
 
 ---
 
@@ -79,6 +82,7 @@ My portfolio: [torralbaronnel-source.github.io/ronnel-portfolio](https://torralb
 ## Currently
 
 - Building and maintaining [NextLevelPanel.site](https://nextlevelpanel.site/), a global SMM panel for creators, brands and resellers
+- Producing product ads, vertical cuts and short scenes with HyperFrames Videos — including the 60-second NextLevelPanel tour embedded on the live site
 - Building and maintaining the Better Quezon City and budget transparency portals
 - Shipping the UCC Spin & Win campaign for UCC Coffee Philippines
 - Working with public government data (BetterGov.ph Budget API) for open-data projects
