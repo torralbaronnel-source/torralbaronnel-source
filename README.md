@@ -1,26 +1,30 @@
 # Hi, I'm Ronnel Torralba
 
-A developer based in **Quezon City, Philippines**, building civic-tech tools that make local government more transparent and easier to use — from city services and directories to public budget data anyone can understand and check.
+A developer based in **Quezon City, Philippines**, building web platforms and civic-tech tools — from a global social media growth panel to city services, directories and public budget data anyone can understand and check.
 
 Currently with **NextLevel Boost PH**, and building in the [BetterGov.ph](https://github.com/bettergovph) ecosystem.
+
+> **Featured app:** [NextLevelPanel.site](https://nextlevelpanel.site/) — a global SMM panel for social media growth with live rates, public-link ordering, refill guarantees and a reseller API.
 
 ---
 
 ## What I'm building
 
+- **NextLevelPanel.site** — a global SMM panel for social media growth: Instagram, TikTok, Facebook and YouTube boosting services, live rates, public-link ordering, refill guarantees, reseller API, mass order and drip-feed.
 - **UCC Spin & Win** — a mobile-first promo microsite for UCC Coffee Philippines: spin and scratch games, guaranteed rewards, server-side prize inventory, and a staff dashboard.
 - **Better Quezon City** — a community transparency portal for Quezon City: city services and guides, government directory, budget, statistics, and news, using live data from the BetterGov.ph Budget API and official QC sources.
 - **Quezon City Budget Portal** — FY2027 budget transparency built on the BetterGov.ph Budget API: NEP vs. House Bill 10858 project comparison and enacted budgets from 2020–2026.
 - **Better LGU Directory** — a community-maintained directory of digital transparency portals across LGUs in the Philippines.
 
-My focus is practical, public-facing software: clear information design, accessible data, and no-backend architectures that rely on public APIs where possible.
+My focus is practical software people actually use: clear information design, reliable data, and serverless architecture that stays simple to run and maintain.
 
 ---
 
-## Featured projects
+## Featured app & projects
 
-| Project | Description | Live site |
+| App / Project | Description | Live site |
 | --- | --- | --- |
+| **NextLevelPanel.site** | Global SMM panel for social media growth — Instagram, TikTok, Facebook and YouTube boosting services with live rates, public-link ordering, refill guarantees, reseller API, mass order and drip-feed | [nextlevelpanel.site](https://nextlevelpanel.site/) |
 | UCC Spin & Win | Mobile-first promo microsite for UCC Coffee Philippines — spin and scratch games, guaranteed rewards, staff dashboard | [ucc-coffeerewardszone.club](https://ucc-coffeerewardszone.club/) |
 | [betterquezoncity](https://github.com/torralbaronnel-source/betterquezoncity) | Community transparency portal for Quezon City — services, directory, budget, statistics, and news | [better-quezon-city.lovable.app](https://better-quezon-city.lovable.app) |
 | [betterquezoncity-budget](https://github.com/torralbaronnel-source/betterquezoncity-budget) | Quezon City budget transparency portal — NEP vs. HB 10858 comparison, enacted budgets 2020–2026 | [budget.betterquezoncity.org](https://budget.betterquezoncity.org/) |
@@ -74,6 +78,7 @@ My portfolio: [torralbaronnel-source.github.io/ronnel-portfolio](https://torralb
 
 ## Currently
 
+- Building and maintaining [NextLevelPanel.site](https://nextlevelpanel.site/), a global SMM panel for creators, brands and resellers
 - Building and maintaining the Better Quezon City and budget transparency portals
 - Shipping the UCC Spin & Win campaign for UCC Coffee Philippines
 - Working with public government data (BetterGov.ph Budget API) for open-data projects
